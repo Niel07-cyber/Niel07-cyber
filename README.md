@@ -17,7 +17,7 @@
 
 ### ⚡ Quick Overview
 
-- 💼 **Current Status:** Completing my End-of-Master graduation internship as a **Data & Backend Engineer** at **Alstom SA** (Charleroi, Belgium).
+- 💼 **Current Status:** Completed my End-of-Master graduation internship as a **Data & Backend Engineer** at **Alstom SA** (Charleroi, Belgium).
 - 🌍 **Location & Mobility:** Based in Lille, France — Open to worldwide relocation and full-time **CDI/CDD** engineering opportunities.
 - 🎓 **Academic Foundation:** Master's degree in Software Engineering from **JUNIA ISEN**.
 - 🌐 **Live Portfolio:** Explore my full interactive profile at [othniel-aryee-portfolio.web.app](https://othniel-aryee-portfolio.web.app/) 🚀
